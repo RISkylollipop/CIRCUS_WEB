@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { FaEnvelope } from "react-icons/fa";
-import styles from "./Contact.module.css";
+import styles from "./contact.module.css";
 
 const BASE_URL = import.meta.env.VITE_BASE_URL
 export const ContactCard = ({ onClose }) => {
