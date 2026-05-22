@@ -230,7 +230,7 @@ const Skills = () => {
 
   return (
     <>
-      <div className={styles.skillsContainer}>
+      <div id="skills" className={styles.skillsContainer}>
         <div className={styles.leftminiskill}>
           <h5>SKILLS</h5>
           <h1>Technologies | Work With</h1>
@@ -255,7 +255,7 @@ const Connect = () => {
 
   return (
     <>
-      <div className={styles.connectContainer}>
+      <div id="#connect" className={styles.connectContainer}>
         <div className={styles.connectLeftmain}>
           <div className={styles.emailMe}>
             <FaEnvelope className={styles.emailMeitem} />
