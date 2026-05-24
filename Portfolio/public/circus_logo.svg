@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00d4d4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00b8b8;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer ring -->
+  <circle cx="100" cy="100" r="72" fill="none" stroke="url(#grad)" stroke-width="2"/>
+
+  <!-- Top circle -->
+  <circle cx="100" cy="62" r="24" fill="none" stroke="url(#grad)" stroke-width="2"/>
+
+  <!-- Bottom left circle -->
+  <circle cx="73" cy="111" r="24" fill="none" stroke="url(#grad)" stroke-width="2"/>
+
+  <!-- Bottom right circle -->
+  <circle cx="127" cy="111" r="24" fill="none" stroke="url(#grad)" stroke-width="2"/>
+
+  <!-- Center dot -->
+  <circle cx="100" cy="95" r="5" fill="#00d4d4"/>
+
+  <!-- Top dot -->
+  <circle cx="100" cy="38" r="4" fill="#00d4d4"/>
+
+  <!-- Bottom left dot -->
+  <circle cx="52" cy="124" r="4" fill="#00d4d4"/>
+
+  <!-- Bottom right dot -->
+  <circle cx="148" cy="124" r="4" fill="#00d4d4"/>
+</svg>
