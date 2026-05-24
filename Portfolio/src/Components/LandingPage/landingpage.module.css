@@ -293,9 +293,10 @@ body {
 
 .mainLeftLayout h1 {
   color: white;
-  font-size: clamp(20px, 3vw, 30px);
+  font-size: clamp(15px, 2vw, 25px);
   line-height: 1.5rem;
   text-shadow: 0 0 2px white;
+  line-height: normal;
 
 }
 

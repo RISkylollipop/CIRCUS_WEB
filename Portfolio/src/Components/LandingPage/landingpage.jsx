@@ -22,7 +22,7 @@ const downloadCV = () => {
   document.body.removeChild(link);
 };
 
-const Cards = ({ data, cardstyle }) => {
+const Cards = ({ data }) => {
   return (
     <>
       {data &&
@@ -179,17 +179,6 @@ const FeaturedProject = () => {
     },
   ];
 
-  const cardStyles = {
-    display: "flex",
-    flex: 1,
-    flexWrap: "wrap",
-    minWidth: "230px",
-    width: "200px",
-    padding: "10px",
-    height: "230px",
-    border: "1px solid rgba(255, 255, 255, 0.1)",
-    borderRadius: "8px",
-  };
   return (
     <>
       <div id="featured" className={styles.projectContainer}>
@@ -205,7 +194,7 @@ const FeaturedProject = () => {
         </div>
 
         <div className={styles.projectMain}>
-          <Cards data={cardData} cardstyle={cardStyles} />
+          <Cards data={cardData} />
         </div>
       </div>
     </>
@@ -255,7 +244,7 @@ const Connect = () => {
 
   return (
     <>
-      <div id="#connect" className={styles.connectContainer}>
+      <div id="connect" className={styles.connectContainer}>
         <div className={styles.connectLeftmain}>
           <div className={styles.emailMe}>
             <FaEnvelope className={styles.emailMeitem} />
@@ -284,7 +273,7 @@ const Connect = () => {
 function LandingPage() {
   const imagePath =
     "https://res.cloudinary.com/dyy43ei93/image/upload/file_00000000414c71f4aff8b15291bc8365_igg7tf.png";
-  const [activeId, setActiveId] = useState("connect");
+  const [activeId, setActiveId] = useState("aboutme");
   const topdivList = [
     { id: "aboutme", label: "About Me" },
     { id: "featured", label: "Projects" },
@@ -304,9 +293,8 @@ function LandingPage() {
     skills: <Skills />,
   };
 
-
-  const now = new Date()
-  const currentYear = now.getFullYear()
+  const now = new Date();
+  const currentYear = now.getFullYear();
 
   return (
     <>
@@ -362,7 +350,10 @@ function LandingPage() {
 
             <div className={styles.mainLeftLayoutbtn}>
               <button
-                onClick={() => setActiveId("featured")}
+                onClick={() => {
+                  // setActiveId("featured");
+                  window.location.hash = "featured";
+                }}
                 title="View Project"
                 className=""
               >
@@ -419,10 +410,13 @@ function LandingPage() {
           <AboutME />
           <FeaturedProject />
           <Skills />
-          <Connect /> 
+          <Connect />
         </div>
         <div className={styles.footer}>
-          <p>&copy; {currentYear} Kelani Yunus Oluwadamilare. All rights reserved.</p>
+          <p>
+            &copy; {currentYear} Kelani Yunus Oluwadamilare. All rights
+            reserved.
+          </p>
 
           {/* <p 
           onClick={()=> handleScroll()}
