@@ -16,7 +16,7 @@ const allowedOrigin = process.env.ALLOWED_ORIGIN
 app.use(
   cors({
     origin: (origin, callback) => {
-      if (!origin || origin !== allowedOrigin) {
+      if (!origin || origin === allowedOrigin) {
         callback(null, true);
       } else {
         callback(new Error(`NOT ALLOWED BY CORS`));
