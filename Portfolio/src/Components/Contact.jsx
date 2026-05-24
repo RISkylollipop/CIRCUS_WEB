@@ -30,7 +30,6 @@ export const ContactCard = ({ onClose }) => {
 
     try {
       setLoading(true);
-      console.log(BASE_URL);
       
       const res = await fetch(`${BASE_URL}/contact`, {
         method: "POST",

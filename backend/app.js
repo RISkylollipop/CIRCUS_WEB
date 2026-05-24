@@ -3,8 +3,12 @@ const app = express();
 require(`dotenv`).config();
 const bodyParser = require(`body-parser`);
 const cors = require(`cors`);
+const rateLimit = require('express-rate-limit');
 const { SendContactMail } = require(`./utilitis/sendMail`);
 const port = process.env.port || 8000;
+
+
+
 
 const allowedOrigin = process.env.ALLOWED_ORIGIN
 ;
@@ -12,7 +16,7 @@ const allowedOrigin = process.env.ALLOWED_ORIGIN
 app.use(
   cors({
     origin: (origin, callback) => {
-      if (!origin || allowedOrigin.includes(origin)) {
+      if (!origin || origin !== allowedOrigin) {
         callback(null, true);
       } else {
         callback(new Error(`NOT ALLOWED BY CORS`));
@@ -24,22 +28,37 @@ app.use(
 app.use(bodyParser.json());
 app.use(express.json());
 
-app.post(`/contact`, async (req, res) => {
+
+
+const contactLimit = rateLimit({
+  windowMs : 24 * 60 * 60 * 1000,
+  max: 2,
+  message: {error: `Too many messages sent. Please try again later.`}
+})
+
+
+app.post(`/contact`, contactLimit, async (req, res) => {
   const { email, contact, project } = req.body;
-  console.log(`Request Received`);
+
   try {
     if (!email || !project || !contact) {
-      return res.status(401).json({ error: `Please Complete Required Field` });
-    } else {
+      return res.status(400).json({ error: `Please Complete Required Field` });
+    } 
+    
+    else if(project.length > 1000 || contact.length > 200){
+      return res.status(400).json({ error: "Input exceeds allowed length" });
+    }
+    
+    else {
       await SendContactMail({ email, contact, project });
-      console.log(`All request Processed`);   
+
       return res.status(200).json({
-        message: `message Email Sent`,
+        message: `Message Sent Successfully`,
       });
     }
   } catch (error) {
     console.error(error)
-    return res.status(400).json({error: `Server Error`})
+    return res.status(500).json({error: `Server Error`})
   }
 });
 app.listen(port, () => {
