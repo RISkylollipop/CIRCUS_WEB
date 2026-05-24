@@ -6,26 +6,27 @@ const cors = require(`cors`);
 const { SendContactMail } = require(`./utilitis/sendMail`);
 const port = process.env.port || 8000;
 
-// const allowedOrigin = `http://localhost:5175/`;
-// app.use(
-//   cors({
-//     origin: (origin, callback) => {
-//       if (!origin || allowedOrigin.includes(origin)) {
-//         callback(null, true);
-//       } else {
-//         callback(new Error(`NOT ALLOWED BY CORS`));
-//       }
-//     },
-//   }),
-// );
+const allowedOrigin = process.env.ALLOWED_ORIGIN
+;
 
-app.use(cors())
+app.use(
+  cors({
+    origin: (origin, callback) => {
+      if (!origin || allowedOrigin.includes(origin)) {
+        callback(null, true);
+      } else {
+        callback(new Error(`NOT ALLOWED BY CORS`));
+      }
+    },
+  }),
+);
+
 app.use(bodyParser.json());
 app.use(express.json());
 
 app.post(`/contact`, async (req, res) => {
   const { email, contact, project } = req.body;
-  console.log(req.body);
+  console.log(`Request Received`);
   try {
     if (!email || !project || !contact) {
       return res.status(401).json({ error: `Please Complete Required Field` });

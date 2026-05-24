@@ -27,7 +27,7 @@ const Cards = ({ data, cardstyle }) => {
     <>
       {data &&
         data.map((card) => (
-          <div key={card.id} style={cardstyle}>
+          <div key={card.id} className={styles.card}>
             <div className={styles.cardBody}>
               <img src={card.image} alt={card.label} />
             </div>
