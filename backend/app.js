@@ -10,8 +10,7 @@ const port = process.env.port || 8000;
 
 
 
-const allowedOrigin = process.env.ALLOWED_ORIGIN
-;
+const allowedOrigin = process.env.ALLOWED_ORIGIN;
 
 app.use(
   cors({
