@@ -175,7 +175,7 @@ const FeaturedProject = () => {
       category: "Web Development",
       label: "Telemedicine Website",
       link: "https://medic-health.onrender.com/",
-      image: LinkstyleAdminOrderPage,
+      image: LinkstyleMerchantDash,
     },
   ];
 
