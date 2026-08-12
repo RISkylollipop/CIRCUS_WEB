@@ -133,6 +133,9 @@ const FeaturedProject = () => {
   const LinkstyleMerchantDash =
     "https://res.cloudinary.com/dyy43ei93/image/upload/Linkstyles_Merchant_Dashboard_kqjtgr.png";
 
+  const medicFrontpage = 
+  "https://res.cloudinary.com/dyy43ei93/image/upload/v1778945132/medicHealth_FrontPage_ryjmmj.png"
+
   const cardData = [
     {
       id: "circus",
@@ -175,7 +178,14 @@ const FeaturedProject = () => {
       category: "Web Development",
       label: "Telemedicine Website",
       link: "https://medic-health.onrender.com/",
-      image: LinkstyleMerchantDash,
+      image: medicFrontpage,
+    },
+    {
+      id: "Portfolio",
+      category: "Web Development",
+      label: "Portfolio Website",
+      link: "https://circusweb.vercel.app/",
+      image: portfolioLink,
     },
   ];
 
