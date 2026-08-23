@@ -138,6 +138,8 @@ const FeaturedProject = () => {
 
   const careerOsPage = 'https://res.cloudinary.com/dyy43ei93/image/upload/v1787496202/career_os_landing_page_v24y7i.png'
 
+  const AiImageGeneartorPage = 'https://res.cloudinary.com/dyy43ei93/image/upload/v1787515267/Image_Generator_Dashboard_u1tw44.png'
+
   const cardData = [
     {
       id: "circus",
@@ -195,6 +197,13 @@ const FeaturedProject = () => {
       label: "AI-Powered Career & Job Search Website",
       link: "https://career-os-client.vercel.app/",
       image: careerOsPage,
+    },
+    {
+      id: "AI Image Generator",
+      category: "Web Development",
+      label: "AI Image Generator",
+      link: "https://circus-web-ai-image-generator.vercel.app/",
+      image: AiImageGeneartorPage,
     },
   ];
 
@@ -301,9 +310,9 @@ function LandingPage() {
   ];
 
   const SocialHandle = [
-    { id: "whatsapp", icon: <FaWhatsapp color="#25D366" />, link: "" },
-    { id: "twitter", icon: <FaXTwitter color="#f3f0f0" />, link: "" },
-    { id: "linkedIn", icon: <FaLinkedin color="#0A66C2" />, link: "" },
+    { id: "whatsapp", icon: <FaWhatsapp color="#25D366" />, link: "https://wa.me/2348032855040?text=Hello%20I%20saw%20your%20portfolio" },
+    { id: "twitter", icon: <FaXTwitter color="#f3f0f0" />, link: "https://x.com/dammylahree" },
+    { id: "linkedIn", icon: <FaLinkedin color="#0A66C2" />, link: "www.linkedin.com/in/kelani-yunus-oluwadamilare" },
   ];
   const SECTIONS = {
     aboutme: <AboutME />,
