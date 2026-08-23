@@ -136,6 +136,8 @@ const FeaturedProject = () => {
   const medicFrontpage = 
   "https://res.cloudinary.com/dyy43ei93/image/upload/v1778945132/medicHealth_FrontPage_ryjmmj.png"
 
+  const careerOsPage = 'https://res.cloudinary.com/dyy43ei93/image/upload/v1787496202/career_os_landing_page_v24y7i.png'
+
   const cardData = [
     {
       id: "circus",
@@ -186,6 +188,13 @@ const FeaturedProject = () => {
       label: "Portfolio Website",
       link: "https://circusweb.vercel.app/",
       image: portfolioLink,
+    },
+    {
+      id: "CareerOs",
+      category: "Web Development",
+      label: "AI-Powered Career & Job Search Website",
+      link: "https://career-os-client.vercel.app/",
+      image: careerOsPage,
     },
   ];
 
