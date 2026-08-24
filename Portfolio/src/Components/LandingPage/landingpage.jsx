@@ -210,7 +210,7 @@ const FeaturedProject = () => {
       id: "Shotally",
       category: "Web Development",
       label: "Payment Reconciliation Website",
-      link: "https://shotally-beige.vercel.app/app",
+      link: "https://shotally-beige.vercel.app",
       image: shotallyPage,
     },
   ];
