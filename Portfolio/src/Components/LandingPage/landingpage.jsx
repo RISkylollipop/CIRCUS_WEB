@@ -140,6 +140,7 @@ const FeaturedProject = () => {
 
   const AiImageGeneartorPage = 'https://res.cloudinary.com/dyy43ei93/image/upload/v1787515267/Image_Generator_Dashboard_u1tw44.png'
 
+  const shotallyPage = 'https://res.cloudinary.com/dyy43ei93/image/upload/v1787559861/shotally_dashboard_lk6kx2.png'
   const cardData = [
     {
       id: "circus",
@@ -204,6 +205,13 @@ const FeaturedProject = () => {
       label: "AI Image Generator",
       link: "https://circus-web-ai-image-generator.vercel.app/",
       image: AiImageGeneartorPage,
+    },
+    {
+      id: "Shotally",
+      category: "Web Development",
+      label: "Payment Reconciliation Website",
+      link: "https://shotally-beige.vercel.app/app",
+      image: shotallyPage,
     },
   ];
 
