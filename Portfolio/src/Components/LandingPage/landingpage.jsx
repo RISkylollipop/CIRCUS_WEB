@@ -11,7 +11,7 @@ import {
 import { FaTwitter, FaXTwitter } from "react-icons/fa6";
 
 import MyCVPath from "/mycv.pdf";
-import MyNewCv from "/mynewcv.pdf";
+import MyNewCv from "/Kelani_Yunus_Full_Stack_Developer.pdf";
 
 const downloadCV = () => {
   const link = document.createElement("a");
